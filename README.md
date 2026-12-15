@@ -24,12 +24,12 @@ Some of the QMD files in this repo are my own and some are modifications I've ma
 | Extension               | `3.22.0.64` | `3.23.0.64` | `3.24.0.149` | `3.25.1.1` | `3.26.0.68` | `3.27.1.0` | `3.27.3.0` | `3.28.0.172` | `3.29.0.153` | `3.29.1.0` | Comment                                                                          |
 | ----------------------- | ----------- | ----------- | ------------ | ---------- | ----------- | ---------- | ---------- | ------------ | ------------ | ---------- | -------------------------------------------------------------------------------- |
 | `batteryPercentage`     | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ✅         |                                                                                  |
-| `clock`                 | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ❌         |                                                                                  |
-| `convertToText_remover` | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ❌         |                                                                                  |
+| `clock`                 | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ✅         |                                                                                  |
+| `convertToText_remover` | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ✅         |                                                                                  |
 | `hideDocumentClose`     | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌           | ❌           | ❌         | Use [hide-document-close](https://github.com/ingatellent) by ingatellent instead |
-| `quickSettingsClock`    | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ❌         |                                                                                  |
-| `quickSettingsTimer`    | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ❌         |                                                                                  |
-| `uncompressDock`        | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ❌         |                                                                                  |
+| `quickSettingsClock`    | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ✅         |                                                                                  |
+| `quickSettingsTimer`    | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ✅         |                                                                                  |
+| `uncompressDock`        | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅           | ✅           | ✅         |                                                                                  |
 | `favoriteButton`        | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌           | ❌           | ❌         | Implemented by reMarkable in later versions                                      |
 | `forceSync`             | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌           | ❌           | ❌         | WIP                                                                              |
 | `tagButton`             | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌           | ❌           | ❌         | Implemented by reMarkable in later versions                                      |
@@ -58,7 +58,7 @@ Some of the QMD files in this repo are my own and some are modifications I've ma
 
 **Note:** You have to set the right timezone on the tablet (you can use [reManager](https://github.com/rmitchellscott/reManager) to set it)
 
-**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`
+**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`, `3.29.1.0`
 
 ---
 
@@ -68,7 +68,7 @@ Some of the QMD files in this repo are my own and some are modifications I've ma
 
 <img src="images/convertToText_remover.png" width="400">
 
-**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`
+**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`, `3.29.1.0`
 
 ---
 
@@ -86,7 +86,7 @@ Use [quicksettings-clock-serif](https://github.com/rmitchellscott) by rmitchells
 
 <img src="images/quickSettingsClock.png" width="400">
 
-**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`
+**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`, `3.29.1.0`
 
 ---
 
@@ -106,7 +106,7 @@ Use [quicksettings-clock-serif](https://github.com/rmitchellscott) by rmitchells
 <img src="images/quickSettingsTimer_4.png" width="600">
 <img src="images/quickSettingsTimer_5.png" width="600">
 
-**Available for:** `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`
+**Available for:** `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`, `3.29.1.0`
 
 ---
 
@@ -118,7 +118,7 @@ Use [quicksettings-clock-serif](https://github.com/rmitchellscott) by rmitchells
 
 <img src="images/uncompressDock.png" width="400">
 
-**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`
+**Available for:** `3.22.0.64`, `3.23.0.64`, `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.28.0.172`, `3.29.0.153`, `3.29.1.0`
 
 ---
 
