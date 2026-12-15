@@ -21,18 +21,18 @@ Some of the QMD files in this repo are my own and some are modifications I've ma
 
 ## Compatibility
 
-| Extension               | `3.22.0.64` | `3.23.0.64` | `3.24.0.149` | `3.25.1.1` | `3.26.0.68` | `3.27.1.0` | `3.27.3.0` | Comment                                                                          |
-| ----------------------- | ----------- | ----------- | ------------ | ---------- | ----------- | ---------- | ---------- | -------------------------------------------------------------------------------- |
-| `batteryPercentage`     | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         |                                                                                  |
-| `clock`                 | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         |                                                                                  |
-| `convertToText_remover` | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         |                                                                                  |
-| `hideDocumentClose`     | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | Use [hide-document-close](https://github.com/ingatellent) by ingatellent instead |
-| `quickSettingsClock`    | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         |                                                                                  |
-| `quickSettingsTimer`    | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         |                                                                                  |
-| `uncompressDock`        | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         |                                                                                  |
-| `favoriteButton`        | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | Implemented by reMarkable in later versions                                      |
-| `forceSync`             | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | WIP                                                                              |
-| `tagButton`             | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | Implemented by reMarkable in later versions                                      |
+| Extension               | `3.22.0.64` | `3.23.0.64` | `3.24.0.149` | `3.25.1.1` | `3.26.0.68` | `3.27.1.0` | `3.27.3.0` | `3.29.1.0` | Comment                                                                          |
+| ----------------------- | ----------- | ----------- | ------------ | ---------- | ----------- | ---------- | ---------- | ---------- | -------------------------------------------------------------------------------- |
+| `batteryPercentage`     | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         | ✅         |                                                                                  |
+| `clock`                 | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ❌         |                                                                                  |
+| `convertToText_remover` | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ❌         |                                                                                  |
+| `hideDocumentClose`     | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌         | Use [hide-document-close](https://github.com/ingatellent) by ingatellent instead |
+| `quickSettingsClock`    | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ❌         |                                                                                  |
+| `quickSettingsTimer`    | ❌          | ❌          | ✅           | ✅         | ✅          | ✅         | ✅         | ❌         |                                                                                  |
+| `uncompressDock`        | ✅          | ✅          | ✅           | ✅         | ✅          | ✅         | ✅         | ❌         |                                                                                  |
+| `favoriteButton`        | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌         | Implemented by reMarkable in later versions                                      |
+| `forceSync`             | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌         | WIP                                                                              |
+| `tagButton`             | ✅          | ✅          | ❌           | ❌         | ❌          | ❌         | ❌         | ❌         | Implemented by reMarkable in later versions                                      |
 
 **Note:** QMDs for version `3.22.4.2` are the same as the ones for `3.22.0.64`.
 
@@ -46,7 +46,7 @@ Some of the QMD files in this repo are my own and some are modifications I've ma
 
 <img src="images/batteryPercentage.png" width="400">
 
-**Available for:** `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`
+**Available for:** `3.24.0.149`, `3.25.1.1`, `3.26.0.68`, `3.27.1.0`, `3.27.3.0`, `3.29.1.0`
 
 ---
 
