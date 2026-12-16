@@ -128,8 +128,8 @@ Use [quicksettings-clock-serif](https://github.com/rmitchellscott) by rmitchells
 
 <img src="images/favoriteButton.png" width="400">
 
-**Available for:** `3.22.0.64`, `3.23.0.64`\*
-*\*No longer needed — implemented by reMarkable in later versions.*
+**Available for:** `3.22.0.64`, `3.23.0.64`
+*No longer needed — implemented by reMarkable in later versions.*
 
 ---
 
@@ -149,5 +149,5 @@ Use [quicksettings-clock-serif](https://github.com/rmitchellscott) by rmitchells
 
 <img src="images/tagButton.png" width="400">
 
-**Available for:** `3.22.0.64`, `3.23.0.64`\*
-*\*No longer needed — implemented by reMarkable in later versions.*
+**Available for:** `3.22.0.64`, `3.23.0.64`
+*No longer needed — implemented by reMarkable in later versions.*
